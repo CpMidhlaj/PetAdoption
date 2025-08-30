@@ -1,0 +1,74 @@
+
+.services-title {
+  font-size: 42px;
+  font-weight: 700;
+  color:  rgb(34, 231, 8);
+}
+
+.services-subtitle {
+  font-size: 25px;
+  margin-top: 10px;
+  color: black;
+}
+
+.orange-line {
+  width: 50px;
+  height: 3px;
+  background-color:rgb(34, 231, 8);
+  margin: 15px auto 0 auto;
+}
+
+.service-box {
+  padding: 20px;
+}
+
+.service-icon {
+  font-size: 40px;
+  margin-bottom: 15px;
+  color: black;
+}
+
+.service-box h5 {
+  font-size: 27px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color:  rgb(34, 231, 8);
+}
+
+.service-box p {
+  font-size: 25px;
+  color:black;
+}
+.stats-container {
+  font-family: Arial, sans-serif;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  
+}
+
+.stats-row {
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.stat-item {
+  flex: 1;
+  padding: 0 15px;
+}
+
+.stat-number {
+  font-size: 50px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #ffffff;
+}
+
+.stat-label {
+  font-size: 20px;
+  color: #ffffff;
+}
+.bg{
+    background-color:  rgb(30, 199, 7);;
+}

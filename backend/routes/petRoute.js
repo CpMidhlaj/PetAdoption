@@ -1,0 +1,11 @@
+const express = require('express');
+const { userAuth } = require('../middleware/userAuth');
+const { addPet, updatePetStatus } = require('../controllers/petControl');
+
+const router = express.Router();
+
+router.route('/addpet').post(userAuth,addPet)
+router.route('/update-pet-status/:id').put(updatePetStatus)
+
+
+module.exports = router

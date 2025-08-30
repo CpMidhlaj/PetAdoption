@@ -1,0 +1,11 @@
+.cnr{ 
+    height: 100vh;
+    background-image: url('bg_2.jpg');
+}
+.r1{
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+.frd h2{
+    color:  #00ca5b ;
+}

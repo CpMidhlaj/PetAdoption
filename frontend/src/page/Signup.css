@@ -1,0 +1,53 @@
+/* Container alignment */
+.cn1 {
+  justify-content: center;
+  align-items: center;
+}
+
+/* Signup card styling */
+.sign-box {
+  background: #ffffff;
+  padding: 100px 40px;          /* more padding */
+  border-radius: 16px;
+  box-shadow: 0px 0px 25px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 500px;      
+}
+
+/* Heading */
+.sign-box h2 {
+   color: #00bd56;
+  font-weight: 600;
+  font-size: 28px;      
+}
+
+/* Form inputs */
+.sign-box input {
+  height: 50px;
+  font-size: 16px;
+}
+
+/* Submit button */
+.sign-box button {
+background-color: #00bd56;
+  border: none;
+  height: 50px;
+  font-weight: bold;
+  font-size: 17px;
+  transition: background-color 0.3s ease;
+}
+
+.sign-box button:hover {
+ background-color: #009f4a;
+}
+
+/* Feedback (optional improvement) */
+.was-validated .form-control:invalid,
+.form-control.is-invalid {
+  border-color: #dc3545;
+}
+
+.was-validated .form-control:valid,
+.form-control.is-valid {
+  border-color: #28a745;
+}
