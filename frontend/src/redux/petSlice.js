@@ -36,7 +36,19 @@ export const updatePetStatusThunk = createAsyncThunk(
     }
   }
 );
-
+export const deletePetThunk =  createAsyncThunk(
+    'product/delete-pet',
+    async (petID,{rejectWithValue})=>{
+        try {
+            const {data} = await instance.delete(`/product/delete-pet/${petID                                                                                                                               }`,{
+                withCredentials:true
+            });
+            return data;
+        } catch (error) {
+              return rejectWithValue({message:error?.response?.data?.message || error.message})
+        }
+    }
+)
 const petSlice = createSlice({
     name:"petSlice",
     initialState,
@@ -78,7 +90,21 @@ const petSlice = createSlice({
             .addCase(updatePetStatusThunk.rejected, (state, action) => {
                 state.loading = false;
                 state.error = action.payload.message;
-            });
+            })
+                .addCase(deletePetThunk.pending, (state) => {
+                    state.loading = true;
+                    state.error = null;
+                }).addCase(deletePetThunk.fulfilled, (state, action) => {
+                    state.loading = false;
+                    state.error = null;
+                    const prevPets = [...state.pets]
+                    const updatePets = prevPets.filter((pr) => pr._id !== action.payload.pet._id)
+                    state.pets = updatePets;
+                    localStorage.setItem('pets', JSON.stringify(state.pets));
+                }).addCase(deletePetThunk.rejected, (state, action) => {
+                    state.loading = false;
+                    state.error = action.payload.message
+                })
      }
 })
 export const {addpet} = petSlice.actions;

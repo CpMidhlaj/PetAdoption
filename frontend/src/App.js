@@ -21,6 +21,7 @@ import Contact from './page/Contact';
 import Checkout from './page/Checkout';
 import Dashboard from './Admin/Dashboard';
 import ListOrders from './Admin/ListOrders';
+import ListPets from './Admin/ListPets';
 
 const App = () =>{
     return(
@@ -46,6 +47,7 @@ const App = () =>{
                 <Route path='/checkout' element={<Checkout/>}/>
                 <Route path='/dashboard' element={<Dashboard/>}/>
                 <Route path='/listorders' element={<ListOrders/>}/>
+                <Route path='/listpets' element={<ListPets/>}/>
             </Routes>
             <Footer/>
         </Router>

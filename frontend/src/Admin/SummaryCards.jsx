@@ -22,7 +22,7 @@ function SummaryCards(){
              <Col md={3}><Card className="cd" ><h2>Total Product</h2><h1>{products.length}</h1></Card></Col>
             </Row>
             <Row className="mt-5"> 
-            <Col md={4}><Card className="cd" as={Link} to=''><h1>Pet List</h1></Card></Col>
+            <Col md={4}><Card className="cd" as={Link} to='/listpets'><h1>Pet List</h1></Card></Col>
             <Col md={4}><Card className="cd" as={Link} to='/listproduct'><h1>Product List</h1></Card></Col>
             <Col md={4}><Card className="cd" as={Link} to='/listorders'><h1>Order List</h1></Card></Col>
             </Row>

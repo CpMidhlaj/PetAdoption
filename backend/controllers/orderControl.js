@@ -64,10 +64,20 @@ exports.buyProductsFromCart = async (req, res) => {
 };
 exports.updateOrderStatus = async (req,res)=>{
   try {
-    const {_id} = req.params;
+    const {id} = req.params;
     const {status} = req.body;
 
-    const order = await Order.findById(_id);
+    //  console.log("req.params ---.", req.params); // debug log
+    // console.log("req.body -->", req.body);
+
+    if (!id) {
+      return res.status(400).json({
+        success: false,
+        message: "Order ID is required",
+      });
+    }
+
+     const order = await Order.findByIdAndUpdate(id);
     if(!order){
        return res.status(404).json({
                 success:false,

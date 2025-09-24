@@ -20,8 +20,9 @@ export const buyProductsFromCartThunk = createAsyncThunk(
 );
 export const updateOrderStatusThunk = createAsyncThunk(
   "order/updateOrderStatus",
-  async ({ _id, status }, { rejectWithValue }) => {
+  async ({_id, status }, { rejectWithValue }) => {
     try {
+      
       const {data} = await instance.put(`/order/update-order-status/${_id}`, { status }, {
         withCredentials:true,
       });
@@ -65,10 +66,12 @@ const orderSlice = createSlice({
                 state.loading = true;
                 state.error = null;
             }).addCase(updateOrderStatusThunk.fulfilled, (state, action) => {
-                const index = state.orders.findIndex(o => o._id === action.payload._id);
-                if (index !== -1) {
-                  state.orders[index] = action.payload;
-                }
+                state.loading = false;
+                state.error= null;
+              const orderIndex = state.orders.findIndex((odr) => odr._id === action.payload.order._id);
+              if (orderIndex !== -1) {
+                state.orders[orderIndex] = action.payload.order;
+              }
             }).addCase(updateOrderStatusThunk.rejected, (state,action)=>{
                 state.loading = false;
                 state.error = action.payload.message

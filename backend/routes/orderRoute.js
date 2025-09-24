@@ -4,6 +4,6 @@ const { buyProductsFromCart, updateOrderStatus } = require('../controllers/order
 const router = express.Router();
 
 router.route('/checkout').post(buyProductsFromCart);
-router.route('/update-order-status/:_id').put(updateOrderStatus);
+router.route('/update-order-status/:id').put(updateOrderStatus);
 
 module.exports = router

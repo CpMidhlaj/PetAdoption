@@ -45,7 +45,7 @@ exports.updatePetStatus = async (req, res) => {
       });
     }
 
-    // Toggle status: 'available' ↔ 'adopted'
+    
     pet.status = pet.status === "available" ? "adopted" : "available";
 
     const updatedPet = await pet.save();
@@ -62,3 +62,29 @@ exports.updatePetStatus = async (req, res) => {
     });
   }
 };
+exports.deletePet = async(req,res)=>{
+     try {
+        const {id} = req.params;
+            const pet = await Pet.findByIdAndDelete(id);
+    
+            if(!pet){
+                  return res.status(404).json({
+                    success:false,
+                    message:"pet not found!",
+                });
+            }
+    
+                res.status(200).json({
+                success:true,
+                message:"pet deleted successfully!",
+                product
+            });
+    
+    
+        } catch (error) {
+             res.status(500).json({
+                success:false,
+                message:error.message,
+            })
+        }
+}

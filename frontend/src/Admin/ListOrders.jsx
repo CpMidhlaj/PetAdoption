@@ -11,7 +11,8 @@ function ListOrders(){
     const toastAndNavigate = useToastAndNavigate();
 
     const handleUpdateStatus = (_id,status)=>{
-        dispatch(updateOrderStatusThunk(_id,status))
+       console.log("handleUpdateStatus called with----->:", { _id, status });
+        dispatch(updateOrderStatusThunk({ _id, status }))
         .unwrap()
         .then((data) => toastAndNavigate(data.success,data.message, '/listorders'))
         .catch((err)=> toastAndNavigate(false, err.message))

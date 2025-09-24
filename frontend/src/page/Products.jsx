@@ -31,7 +31,7 @@ function Products(){
                 {product.productDiscription}
                 </Card.Text>
                 <h2>{product.productPrice}</h2>
-                <Button>BUY</Button>
+                <Button as={Link} to='/checkout'>BUY</Button>
                 <Button variant="primary" className="b" onClick={()=>{handleAddToCart(product)}} >ADD TO CART</Button>
               </Card.Body>
             </Card>
