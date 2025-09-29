@@ -10,9 +10,9 @@ function HomeCarosal(){
       <Carousel.Item >
        <Image src="./image/bg_1.jpg"  style={{opacity:'.9'}}/>
         <Carousel.Caption className="cptn">
-          <p>Open your heart and home to a friend for life.</p>
-          <h1>Do you think about adopting a pet?</h1>
-          <Button className="btn" as={Link} to='/pets'>FIND OUT NOW</Button>
+          <p className="fade-text">Open your heart and home to a friend for life.</p>
+          <h1 className="fade-text">Do you think about adopting a pet?</h1>
+          <Button className="btn fade-text" as={Link} to='/pets'>FIND OUT NOW</Button>
         </Carousel.Caption>
       </Carousel.Item>
       {/* <Carousel.Item interval={2000}>

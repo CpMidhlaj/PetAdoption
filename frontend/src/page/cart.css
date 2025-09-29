@@ -1,9 +1,18 @@
 .top{
     margin-top: 80px;
+    margin-bottom: 30px;
+    justify-content: center;
 }
 .tb{
     width: 100px;
 }
 .qnt{
     width: 200px;
+}
+.ecd{
+    width: 300px;
+    height: 100px;
+    padding-left: 50px;
+    padding-top: 30px;
+    color: #00c853;
 }

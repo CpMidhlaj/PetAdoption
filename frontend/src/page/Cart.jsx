@@ -1,4 +1,4 @@
-import { Button, Col, Container, Form, Image, InputGroup, Row, Table } from "react-bootstrap";
+import { Button, Card, Col, Container, Form, Image, InputGroup, Row, Table } from "react-bootstrap";
 import "./cart.css";
 import { useDispatch, useSelector } from "react-redux";
 import { deleteCartItem, handleCartDecrement, handleCartIncrement } from "../redux/productSlice";
@@ -67,7 +67,9 @@ function Cart() {
         </Row>
       ) :(
           <Row className="top">
-            <h2>cart is empty</h2>
+            <Card className="ecd">
+                  <h2>cart is empty</h2>
+            </Card>
           </Row>
       ) }
   </Container>

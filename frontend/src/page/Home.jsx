@@ -2,6 +2,7 @@ import { Container, Row, Col } from "react-bootstrap";
 import { FaHeart, FaDog, FaAward, FaHandsHelping } from "react-icons/fa";
 import HomeCarosal from "../component/Homecarosal";
 import "./home.css";
+import CountUp from './CountUp'
 
 function Home() {
   return (
@@ -55,19 +56,19 @@ function Home() {
         <div className="stats-container">
           <div className="stats-row">
             <div className="stat-item">
-              <div className="stat-number">50</div>
+              <div className="stat-number"><CountUp from={0} to={50} separator="," direction="up" duration={1} className="count-up-text"/></div>
               <div className="stat-label">Customer</div>
             </div>
             <div className="stat-item">
-              <div className="stat-number">8,500</div>
+              <div className="stat-number"><CountUp from={0} to={10} separator="," direction="up" duration={1} className="count-up-text"/></div>
               <div className="stat-label">Professionals</div>
             </div>
             <div className="stat-item">
-              <div className="stat-number">20</div>
+              <div className="stat-number"><CountUp from={0} to={100} separator="," direction="up" duration={1} className="count-up-text"/>+</div>
               <div className="stat-label">Products</div>
             </div>
             <div className="stat-item">
-              <div className="stat-number">50</div>
+              <div className="stat-number"><CountUp from={0} to={100} separator="," direction="up" duration={1} className="count-up-text"/></div>
               <div className="stat-label">Pets Hosted</div>
             </div>
           </div>
